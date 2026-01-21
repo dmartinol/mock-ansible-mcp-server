@@ -1,0 +1,58 @@
+# Git
+.git/
+.gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.hypothesis/
+
+# Linting / Type checking
+.ruff_cache/
+.mypy_cache/
+.pytype/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Documentation (README.md needed for package build)
+CLAUDE.md
+docs/
+
+# Development tools
+Makefile
+.ruff.toml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Tests
+tests/
+
+# Logs
+*.log
+firebase-debug.log
+
+# Environment files
+.env
